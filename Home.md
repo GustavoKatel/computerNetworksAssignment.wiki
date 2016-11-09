@@ -14,7 +14,7 @@ Welcome to the computerNetworksAssigment wiki!
 * Ask coordinator for list of active channels
 * Ask server to join or leave a channel
 
-## Channels
+## Channel
 * When empty, it is automatically closed by the server
 * Supports only broadcast messages
 
