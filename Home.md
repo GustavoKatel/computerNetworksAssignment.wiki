@@ -21,7 +21,7 @@ Welcome to the computerNetworksAssigment wiki!
 # Workflows
 ## Client creates a channel
 1. Client asks for coordinator to create a channel
-2. Coordinator choose a random server and opens the channel
+2. Coordinator chooses a random server and opens the channel
 
 ## Client connects to channel
 1. Client asks coordinator for list of channels
