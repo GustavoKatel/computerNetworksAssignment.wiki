@@ -30,3 +30,5 @@ Welcome to the computerNetworksAssigment wiki!
 ## Client leaves a channel
 1. Client asks server to leave a channel
 2. If channel is empty, server destroy channel and notify coordinator
+
+# Messages
